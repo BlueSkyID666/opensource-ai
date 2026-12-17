@@ -46,5 +46,28 @@
     "stars": 0,
     "featured": true,
     "byok": true
+  },
+  {
+    "id": "4",
+    "name": "Orkas",
+    "description": "MIT-licensed desktop app for asking questions across project documents and checking answers against cited passages.",
+    "longDescription": "Orkas covers the document question-answering and evidence review workflow documented by Anara. Bring approved documents into a project, ask a question, and open the cited passages to verify important claims. Commander can coordinate OfficeWorker and other specialist agents to turn the checked material into a brief or slides. Orkas provides macOS and Windows desktop builds, supports your own compatible model provider, and leaves model charges to the provider.",
+    "githubUrl": "https://github.com/Orkas-AI/Orkas",
+    "tags": [
+      "Documents",
+      "Research",
+      "AI Agents"
+    ],
+    "techStack": [
+      "TypeScript",
+      "React",
+      "Electron"
+    ],
+    "ycBatch": "S24",
+    "startupName": "Anara",
+    "proprietaryService": "Anara",
+    "proprietaryPrice": "Free plan and paid tiers",
+    "featured": false,
+    "byok": true
   }
 ]
